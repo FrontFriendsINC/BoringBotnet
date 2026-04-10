@@ -1,0 +1,12 @@
+{
+  "name": "mineflayer-bot-farm",
+  "version": "1.0.0",
+  "description": "Multi-bot Minecraft bot using mineflayer",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.0"
+  }
+}
